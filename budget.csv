@@ -1,0 +1,5 @@
+ID,Amount,Category,Date,Type
+0,777999.00,entertainment,2026-120-11,expense
+1,1500.00,groceries,2026-120-11,expense
+2,20000.00,deposit,2026-120-11,income
+3,850000.00,salary,2026-120-11,income
